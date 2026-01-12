@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Confirmation</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f6f8fb;
+            margin: 0;
+            padding: 0;
+            color: #333333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #2d6a4f;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 26px;
+                letter-spacing: 0.5px;
+            }
+
+        .content {
+            padding: 30px 40px;
+            line-height: 1.6;
+        }
+
+            .content h2 {
+                color: #2d6a4f;
+            }
+
+        .button {
+            display: inline-block;
+            background-color: #2d6a4f;
+            color: white;
+            padding: 12px 24px;
+            margin: 25px 0;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+            .button:hover {
+                background-color: #40916c;
+            }
+
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+            padding: 20px 10px;
+            background-color: #f0f0f0;
+        }
+
+            .footer a {
+                color: #2d6a4f;
+                text-decoration: none;
+                font-weight: 600;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CoffeeShop Chain Manager</h1>
+        </div>
+        <div class="content">
+            <h2>Hello, {{FullName}}!</h2>
+            <p>
+                Thank you for signing up with <strong>CoffeeShop Chain Manager</strong>.
+                To complete your registration and verify your email address, please click the button below.
+            </p>
+            <a href="{{ConfirmLink}}" class="button">Confirm My Email</a>
+            <p>
+                If you didn’t create an account, you can safely ignore this email.
+            </p>
+            <p>Warm regards,<br>The CoffeeShop Team ☕</p>
+        </div>
+        <div class="footer">
+            <p>
+                © 2025 CoffeeShop Chain Manager. All rights reserved.<br>
+                <a href="#">Visit our website</a> | <a href="#">Privacy Policy</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
